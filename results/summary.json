@@ -1,0 +1,26 @@
+{
+  "seed": 2023,
+  "baseline_km": 1000.0,
+  "far_to_near_exposure": 0.125,
+  "near_observed": 24118,
+  "far_observed": 763,
+  "injected_amplitude": 0.9,
+  "injected_splitting_eV2": 0.00248,
+  "fit": {
+    "amplitude": 0.9,
+    "splitting_eV2": 0.00246,
+    "min_deviance": 32.05262896035492,
+    "amplitude_profile_delta_le_1": [
+      [
+        0.8925,
+        0.9075
+      ]
+    ],
+    "splitting_eV2_profile_delta_le_1": [
+      [
+        0.002435,
+        0.002485
+      ]
+    ]
+  }
+}
